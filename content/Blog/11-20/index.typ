@@ -367,7 +367,7 @@ $ R(D) = 1/2 log_2 (sigma^2 / D), quad 0 < D <= sigma^2 $
 
 == *拓：网络信息论*
 #figure[
-  #image("imgs/11.png", width: 40%)
+  #image("imgs/13.png", width: 40%)
 ]
 #line(length: 100%, stroke: 0.6pt)
 
