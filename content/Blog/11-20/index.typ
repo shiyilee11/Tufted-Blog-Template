@@ -307,7 +307,7 @@ $ h(X, Y) = h(X) + h(Y | X), quad I(X; Y) = h(X) - h(X | Y) = D_"KL" (f_(X Y) ||
 #line(length: 100%, stroke: 0.6pt)
 
 
-== 高斯最大熵*
+== *高斯最大熵*
 #figure[
   #image("imgs/11.png", width: 40%)
 ]
