@@ -92,6 +92,11 @@
 })();
 
 #let murmurs = (
+		  (
+		
+    date: datetime(year: 2026, month: 11, day: 24),
+    body: [信息论全部内容已更新完毕！！🎆大家可以尝试问问BYREDO的香水，感觉冷调的都蛮好闻的，咻咻😄],
+  ),
 
 	  (
 		

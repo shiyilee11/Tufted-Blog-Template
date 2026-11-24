@@ -53,6 +53,12 @@
 
 #series-block(title: "信息论", tone: "blue")[
 
+            #tufted.blog-entry(
+    date: datetime(year: 2026, month: 11, day: 24),
+    path: "11-24",
+    title: "信息论 | 信息价值与最优决策",
+  )
+
           #tufted.blog-entry(
     date: datetime(year: 2026, month: 11, day: 20),
     path: "11-20",
