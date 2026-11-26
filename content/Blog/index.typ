@@ -48,7 +48,7 @@
   #tag(<transformer-architecture>, [🤖 Transformer 架构演进])
   #tag(<transformer-backprop>, [🔁 Transformer 反向传播])
   #tag(<generative-models>, [🧩 计算机视觉与生成模型])
-  #tag(<math>, [📐 数学推导])
+  #tag(<math>, [📐 数学与算法])
 ])
 
 #series-block(title: "信息论", tone: "blue")[
@@ -213,6 +213,11 @@
 ] <generative-models>
 
 #series-block(title: "数学推导", tone: "cyan")[
+    #tufted.blog-entry(
+    date: datetime(year: 2026, month: 11, day: 26),
+    path: "11-26",
+    title: "线性代数｜个人整理（MIT版本）",
+  )
   #tufted.blog-entry(
     date: datetime(year: 2026, month: 6, day: 8),
     path: "6-8",
