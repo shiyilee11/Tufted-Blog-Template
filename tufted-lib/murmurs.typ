@@ -92,6 +92,13 @@
 })();
 
 #let murmurs = (
+
+
+			  (
+		
+    date: datetime(year: 2026, month: 11, day: 27),
+    body: [旧账清理完毕，之前学习的Agent和线性代数已经整理了！！！😄],
+  ),
 		  (
 		
     date: datetime(year: 2026, month: 11, day: 24),

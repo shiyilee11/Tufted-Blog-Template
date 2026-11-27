@@ -306,6 +306,11 @@
 ] <papers>
 
 #series-block(title: "Agentic AI", tone: "amber")[
+    #tufted.blog-entry(
+    date: datetime(year: 2026, month: 11, day: 27),
+    path: "11-27",
+    title: "Agentic AI（3）｜ 综合整理（基于2026 Google的5-Days Course）",
+  )
   #tufted.blog-entry(
     date: datetime(year: 2026, month: 8, day: 14),
     path: "8-14",
@@ -328,7 +333,6 @@
 
 #line(length: 100%, stroke: 0.6pt)
 
-
 == 语言学习 <language>
 
 #html.div(class: "blog-tags", [
@@ -343,6 +347,11 @@
     title: "日语 ｜ 记录五十音学习以及音调和特殊读法",
   )
 ] <jp>
+
+== Just talk <talking>
+
+
+
 
 // ==================== 个人文件夹 ====================
 == 个人文件夹 <private>
