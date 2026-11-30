@@ -341,6 +341,12 @@
 ])
 
 #series-block(title: "日语", tone: "amber")[
+
+    #tufted.blog-entry(
+    date: datetime(year: 2026, month: 11, day: 30),
+    path: "11-30",
+    title: "日语｜动词变位",
+  )
   #tufted.blog-entry(
     date: datetime(year: 2026, month: 11, day: 5),
     path: "11-5",
